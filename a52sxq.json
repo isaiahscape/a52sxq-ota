@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "datetime": 1798533819,
+    "files": [
+      {
+        "filename": "PixelOS_a52sxq-incremental-20261229-0701-to-20261229-0843.zip",
+        "os_patch_level": "2026-12-05",
+        "os_sdk_level": 37,
+        "sha256": "e1b5806dd9eb753de457704fcfed1fa335ce1705dd48670b9b7519d8957d43c8",
+        "size": 38605110,
+        "url": "https://github.com/isaiahscape/a52sxq-ota/releases/download/20261229-0843/PixelOS_a52sxq-incremental-20261229-0701-to-20261229-0843.zip",
+        "ota_property_files": "metadata:69:452,metadata.pb:589:301                 "
+      }
+    ],
+    "type": "ci",
+    "version": "17.2"
+  }
+]

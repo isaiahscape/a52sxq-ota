@@ -1,4 +1,9 @@
-# 29-Dec-2026
+# 29-Dec-2026 (build 0843)
+
+- Fixed a media service crash that stopped some video thumbnails from loading, mostly 4K ones
+- Incremental updates now always include the ROM's kernel, so the phone still boots after updating from a custom kernel. Flash your custom kernel again after each update if you use one
+
+# 29-Dec-2026 (build 0701)
 
 **System**
 - Initial PixelOS 17.2 build (Android 17 QPR2)
