@@ -1,3 +1,10 @@
+# 30-Dec-2026 (build 1831)
+
+- Fixed black bars beside portrait-only apps, such as Messenger, in bubbles in landscape
+- Moved charging control and charging speed higher up in Battery settings
+- Settings search no longer lists tap and lift gestures the phone doesn't support
+- Fixed a memory bug when reading NTFS drives
+
 # 29-Dec-2026 (build 0843)
 
 - Fixed a media service crash that stopped some video thumbnails from loading, mostly 4K ones
