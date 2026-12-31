@@ -1,18 +1,29 @@
 [
   {
-    "datetime": 1798533819,
+    "datetime": 1798655463,
     "files": [
       {
-        "filename": "PixelOS_a52sxq-incremental-20261229-0701-to-20261229-0843.zip",
+        "filename": "PixelOS_a52sxq-incremental-20261229-0701-to-20261230-1831.zip",
         "os_patch_level": "2026-12-05",
         "os_sdk_level": 37,
-        "sha256": "e1b5806dd9eb753de457704fcfed1fa335ce1705dd48670b9b7519d8957d43c8",
-        "size": 38605110,
-        "url": "https://github.com/isaiahscape/a52sxq-ota/releases/download/20261229-0843/PixelOS_a52sxq-incremental-20261229-0701-to-20261229-0843.zip",
+        "sha256": "9f052a3fa1d3509b9ad9b5bc9a1a7d58f3bfa8b0ce1a5fdfd76476b3325f1517",
+        "size": 72533303,
+        "url": "https://github.com/isaiahscape/a52sxq-ota/releases/download/20261230-1831/PixelOS_a52sxq-incremental-20261229-0701-to-20261230-1831.zip",
         "ota_property_files": "metadata:69:452,metadata.pb:589:301                 "
       }
     ],
     "type": "ci",
-    "version": "17.2"
+    "version": "17.2",
+    "incremental": [
+      {
+        "filename": "PixelOS_a52sxq-incremental-20261229-0843-to-20261230-1831.zip",
+        "os_patch_level": "2026-12-05",
+        "os_sdk_level": 37,
+        "sha256": "63a8b726ae7759626097005e9f7e3a6919884b2f751807895568097496d566b1",
+        "size": 72427645,
+        "url": "https://github.com/isaiahscape/a52sxq-ota/releases/download/20261230-1831/PixelOS_a52sxq-incremental-20261229-0843-to-20261230-1831.zip",
+        "ota_property_files": "metadata:69:452,metadata.pb:589:301                 "
+      }
+    ]
   }
 ]
